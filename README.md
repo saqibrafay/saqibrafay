@@ -1,23 +1,13 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/hyderabad-mobile.svg">
-    <img src="assets/hyderabad.svg" width="100%" alt="Hi, I’m Rafay. Full-stack developer based in Hyderabad, India.">
-  </picture>
+  <img width="100%" src="assets/abdul-rafay.webp" alt="Abdul Rafay — Full Stack Developer. A rainy night at a desk overlooking Hyderabad.">
 </p>
 
-I build **web and mobile apps for investment banking teams** at VAlignIT. I design portfolio screens in English and right-to-left Arabic, and I’m building a Go service to stream market data over WebSockets.
+I build **React** and **React Native** apps for investment banking teams at VAlignIT in Hyderabad.
+
+I design portfolio screens that work in both English and right-to-left Arabic. I’m also building a **Go** service to stream live market data over **WebSockets**.
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/tools-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-    <img width="100%" src="assets/tools.svg" alt="JavaScript, React, React Native, Go, Python, SQL and Git">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://saqibrafay.me/"><img height="36" src="assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://saqibrafay.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio.svg" width="136" alt="Portfolio"></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/mohdabdulrafay1/"><img height="36" src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mohdabdulrafay1/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin.svg" width="136" alt="LinkedIn"></picture></a>
 </p>

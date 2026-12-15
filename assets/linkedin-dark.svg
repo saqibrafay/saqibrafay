@@ -1,0 +1,14 @@
+<svg width="233" height="72" viewBox="0 0 233 72" xmlns="http://www.w3.org/2000/svg">
+<title>LinkedIn</title><style>@media (prefers-reduced-motion:no-preference){.steam{animation:rise 3.1s ease-in-out infinite}.delay{animation-delay:-1.55s}@keyframes rise{0%,100%{opacity:.45;transform:translate(0,2px)}50%{opacity:1;transform:translate(1px,-2px)}}}</style>
+<g stroke="#fff2d6" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13 54Q26 59 58 55M16 56Q31 65 51 57" stroke="#ffc060" stroke-width="1.8"/>
+<path d="M46 32C62 22 63 45 45 45" fill="#122738"/>
+<path fill="#122738" d="M16 29Q16 48 24 53Q33 57 43 53Q49 47 49 29Z"/>
+<path d="M21 36Q23 52 31 52" stroke="#f9ae44" stroke-width="4"/>
+<ellipse cx="32.5" cy="29" rx="16.5" ry="4.5" fill="#122738"/>
+<ellipse cx="32.5" cy="30" rx="13" ry="2.8" fill="#76432a" stroke="none"/>
+<g stroke="#ffc060" stroke-width="2.1"><path class="steam" d="M27 20C18 12 32 12 27 6"/><path class="steam delay" d="M38 20C29 11 43 12 37 4"/></g></g>
+<text x="75" y="44" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#fff2d6" letter-spacing="-.8">LinkedIn</text>
+<path fill="none" stroke="#fff2d6" stroke-linecap="round" stroke-width="3" d="M193 41l15-15m-14 0h14v14"/>
+<path d="M74 54Q130 48 207 52Q162 52 133 54L157 54Q85 58 74 54" fill="#f9ae44"/>
+</svg>
