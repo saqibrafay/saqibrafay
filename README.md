@@ -7,8 +7,6 @@
 
 I build **web and mobile apps for investment banking teams** at VAlignIT. I design portfolio screens in English and right-to-left Arabic, and I’m building a Go service to stream market data over WebSockets.
 
-I also write software that tests software. My **Python agent** for UI testing cut manual QA work by about 60%.
-
 <p align="center">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-mobile-dark.svg">
