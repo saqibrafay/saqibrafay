@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="46" viewBox="0 0 174 46"><title>View LinkedIn</title>
+<rect x=".6" y=".6" width="172.8" height="44.8" rx="10" fill="#0c1c30" stroke="#596e85" stroke-width="1.2"/>
+<g transform="translate(13 5)"><g transform="translate(1 7) scale(.916667)"><rect width="24" height="24" rx="1.8" fill="#0A66C2"/><path fill="#fff" d="M5.34 3.41a2.064 2.064 0 1 1 0 4.128 2.064 2.064 0 0 1 0-4.128ZM3.56 9h3.56v11.45H3.56Zm5.79 0h3.414v1.563h.048c.475-.9 1.637-1.85 3.37-1.85 3.604 0 4.27 2.373 4.27 5.456v6.28h-3.56v-5.567c0-1.328-.025-3.037-1.85-3.037-1.852 0-2.136 1.447-2.136 2.94v5.665H9.35Z"/></g></g>
+<text x="44" y="28" font-family="Arial, sans-serif" font-size="14.5" fill="#fff" text-anchor="start" letter-spacing="-.25" font-weight="bold">View LinkedIn</text>
+<g transform="translate(149 17)" fill="none" stroke="#ffc56b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 11L11 1M1 1H11V11"/></g>
+</svg>
