@@ -5,7 +5,7 @@
 
 I build full-stack applications, from market dashboards to tools for reviewing and approving data changes.
 
-**[Portfolio ↗](https://saqibrafay.dev/)** · **[LinkedIn ↗](https://www.linkedin.com/in/mohdabdulrafay1/)** · **[Repositories](https://github.com/saqibrafay?tab=repositories)**
+**[Portfolio ↗](https://saqibrafay.me/)** · **[LinkedIn ↗](https://www.linkedin.com/in/mohdabdulrafay1/)** · **[Repositories](https://github.com/saqibrafay?tab=repositories)**
 
 ## Selected work
 
